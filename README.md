@@ -1,4 +1,3 @@
 # day7-git-practice
 ## About
-
-About: version A
+About: version A and version B
